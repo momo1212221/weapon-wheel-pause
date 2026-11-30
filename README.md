@@ -73,8 +73,9 @@ Ratchet & Clank PAL and NTSC-U.
 
 ## Compatibility
 
-- **Pause Weapon Wheel** (`pause-weapon-wheel`, glawks' earlier mod): conflicts (both replace the
-  quick select and pause the game). The manifest says so.
+- **Pause Weapon Wheel** (`pause-weapon-wheel`, glawks' earlier mod) and any other mod that replaces
+  the quick select (such as Spiral Weapon Wheel): use one at a time. The manifest doesn't name
+  `pause-weapon-wheel`, because the mod hub skips a version that names a mod it doesn't list.
 - **Gadget Quick Use**: untested together. It reads Triangle at pads, faucets and the Swingshot. A
   press it takes out of the pad report never reaches this mod; a press it leaves in may do both.
 - **Enhanced Movement**: while the paused quick select is open the right-stick camera does not
